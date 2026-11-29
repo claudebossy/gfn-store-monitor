@@ -3548,6 +3548,12 @@
       "STEAM"
     ]
   },
+  "between horizons a sci fi detective adventure": {
+    "name": "Between Horizons – A Sci-Fi Detective Adventure",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "beyond contact": {
     "name": "Beyond Contact",
     "stores": [
@@ -6858,6 +6864,12 @@
   },
   "crash drive 3": {
     "name": "Crash Drive 3",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "crash protocol the wrong directive": {
+    "name": "Crash Protocol: The Wrong Directive",
     "stores": [
       "STEAM"
     ]
@@ -11129,6 +11141,12 @@
       "STEAM"
     ]
   },
+  "exorcismus vade retro satana": {
+    "name": "EXORCISMUS: Vade Retro Satana",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "exotanks": {
     "name": "ExoTanks",
     "stores": [
@@ -12009,6 +12027,12 @@
     "name": "Five Nights at Freddy's: Security Breach",
     "stores": [
       "EPIC",
+      "STEAM"
+    ]
+  },
+  "five shifts at zlata s demo": {
+    "name": "Five Shifts at Zlata’s DEMO",
+    "stores": [
       "STEAM"
     ]
   },
@@ -17419,6 +17443,12 @@
       "STEAM"
     ]
   },
+  "lacuna a sci fi noir adventure": {
+    "name": "Lacuna – A Sci-Fi Noir Adventure",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "laika aged through blood": {
     "name": "Laika: Aged Through Blood",
     "stores": [
@@ -21229,6 +21259,12 @@
   },
   "nivalis nights": {
     "name": "Nivalis Nights",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "no asteroids": {
+    "name": "No Asteroids",
     "stores": [
       "STEAM"
     ]
@@ -27848,6 +27884,12 @@
   },
   "silver pines": {
     "name": "Silver Pines",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "silver service tidy up the grand buffet": {
+    "name": "Silver Service: Tidy Up the Grand Buffet",
     "stores": [
       "STEAM"
     ]

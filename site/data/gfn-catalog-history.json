@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:22:20+00:00",
+  "generated_at": "2026-11-29T20:28:45+00:00",
   "country": "CH",
   "language": "en_US",
   "entries": [
@@ -7731,6 +7731,58 @@
       "new_game_count": 0,
       "new_store_count": 0,
       "new_games": [],
+      "new_stores": []
+    },
+    {
+      "timestamp": "2026-11-29T20:28:45+00:00",
+      "baseline": false,
+      "catalog_game_count": 6370,
+      "new_game_count": 7,
+      "new_store_count": 0,
+      "new_games": [
+        {
+          "name": "Between Horizons – A Sci-Fi Detective Adventure",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Crash Protocol: The Wrong Directive",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "EXORCISMUS: Vade Retro Satana",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Five Shifts at Zlata’s DEMO",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Lacuna – A Sci-Fi Noir Adventure",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "No Asteroids",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Silver Service: Tidy Up the Grand Buffet",
+          "stores": [
+            "STEAM"
+          ]
+        }
+      ],
       "new_stores": []
     }
   ]
