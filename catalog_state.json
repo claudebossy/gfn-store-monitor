@@ -27713,6 +27713,12 @@
       "STEAM"
     ]
   },
+  "shred a billion": {
+    "name": "SHRED A BILLION",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "shredders": {
     "name": "Shredders",
     "stores": [
@@ -37219,6 +37225,12 @@
   },
   "warhammer 40 000 dawn of war definitive edition": {
     "name": "Warhammer 40,000: Dawn of War - Definitive Edition",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "warhammer 40 000 dawn of war iv painter demo": {
+    "name": "Warhammer 40,000: Dawn of War IV – Painter Demo",
     "stores": [
       "STEAM"
     ]
