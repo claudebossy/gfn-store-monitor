@@ -11764,6 +11764,12 @@
       "STEAM"
     ]
   },
+  "fear in hospital": {
+    "name": "Fear in Hospital",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "fear tall grass demo": {
     "name": "Fear Tall Grass Demo",
     "stores": [
@@ -11880,6 +11886,12 @@
   },
   "find 101 doomers": {
     "name": "Find 101 Doomers",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "find the needle": {
+    "name": "Find The Needle",
     "stores": [
       "STEAM"
     ]
@@ -18133,6 +18145,12 @@
       "STEAM"
     ]
   },
+  "logistic expert": {
+    "name": "Logistic Expert",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "lok digital": {
     "name": "LOK Digital",
     "stores": [
@@ -18729,6 +18747,12 @@
   },
   "mahjong": {
     "name": "Mahjong",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "mahjong magic chips": {
+    "name": "Mahjong: Magic Chips",
     "stores": [
       "STEAM"
     ]
@@ -19678,6 +19702,12 @@
   },
   "miner shop simulator demo": {
     "name": "Miner Shop Simulator Demo",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "miner shop simulator prologue": {
+    "name": "Miner Shop Simulator : Prologue",
     "stores": [
       "STEAM"
     ]
@@ -20889,6 +20919,12 @@
   },
   "neon breaker endless arcade": {
     "name": "Neon Breaker: Endless Arcade",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "neon breaker endless arcade demo": {
+    "name": "Neon Breaker: Endless Arcade Demo",
     "stores": [
       "STEAM"
     ]
@@ -22758,6 +22794,12 @@
   },
   "parkasaurus": {
     "name": "Parkasaurus",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "parking 3d": {
+    "name": "Parking 3D",
     "stores": [
       "STEAM"
     ]
@@ -28340,6 +28382,12 @@
       "STEAM"
     ]
   },
+  "slot or not": {
+    "name": "Slot or Not",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "slots daggers": {
     "name": "Slots & Daggers",
     "stores": [
@@ -28706,6 +28754,12 @@
   },
   "son of a gun": {
     "name": "Son of a Gun",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "son of a gun demo": {
+    "name": "Son of a Gun Demo",
     "stores": [
       "STEAM"
     ]
@@ -37229,6 +37283,12 @@
       "STEAM"
     ]
   },
+  "warhammer 40 000 dawn of war iv": {
+    "name": "Warhammer 40,000: Dawn of War IV",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "warhammer 40 000 dawn of war iv painter demo": {
     "name": "Warhammer 40,000: Dawn of War IV – Painter Demo",
     "stores": [
@@ -39020,6 +39080,12 @@
   },
   "zhp unlosing ranger vs darkdeath evilman": {
     "name": "ZHP: Unlosing Ranger vs. Darkdeath Evilman",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "zic survival": {
+    "name": "ZIC: Survival",
     "stores": [
       "STEAM"
     ]

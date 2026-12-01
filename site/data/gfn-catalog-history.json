@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T08:14:52+00:00",
+  "generated_at": "2026-12-01T01:57:32+00:00",
   "country": "CH",
   "language": "en_US",
   "entries": [
@@ -7800,6 +7800,82 @@
         },
         {
           "name": "Warhammer 40,000: Dawn of War IV – Painter Demo",
+          "stores": [
+            "STEAM"
+          ]
+        }
+      ],
+      "new_stores": []
+    },
+    {
+      "timestamp": "2026-12-01T01:57:32+00:00",
+      "baseline": false,
+      "catalog_game_count": 6383,
+      "new_game_count": 11,
+      "new_store_count": 0,
+      "new_games": [
+        {
+          "name": "Fear in Hospital",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Find The Needle",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Logistic Expert",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Mahjong: Magic Chips",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Miner Shop Simulator : Prologue",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Neon Breaker: Endless Arcade Demo",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Parking 3D",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Slot or Not",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Son of a Gun Demo",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Warhammer 40,000: Dawn of War IV",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "ZIC: Survival",
           "stores": [
             "STEAM"
           ]
