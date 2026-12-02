@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:57:32+00:00",
+  "generated_at": "2026-12-02T02:20:04+00:00",
   "country": "CH",
   "language": "en_US",
   "entries": [
@@ -7876,6 +7876,52 @@
         },
         {
           "name": "ZIC: Survival",
+          "stores": [
+            "STEAM"
+          ]
+        }
+      ],
+      "new_stores": []
+    },
+    {
+      "timestamp": "2026-12-02T02:20:04+00:00",
+      "baseline": false,
+      "catalog_game_count": 6389,
+      "new_game_count": 6,
+      "new_store_count": 0,
+      "new_games": [
+        {
+          "name": "Dance Dance Incremental Demo",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Dumpster Gang Demo",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "FreeLances: Blood for Profit",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Hela: of Mice & Magic",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Militsioner Demo",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Visage",
           "stores": [
             "STEAM"
           ]

@@ -7489,6 +7489,12 @@
       "STEAM"
     ]
   },
+  "dance dance incremental demo": {
+    "name": "Dance Dance Incremental Demo",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "dandara trials of fear edition": {
     "name": "Dandara: Trials of Fear Edition",
     "stores": [
@@ -9627,6 +9633,12 @@
     "name": "Duet Night Abyss",
     "stores": [
       "UNKNOWN"
+    ]
+  },
+  "dumpster gang demo": {
+    "name": "Dumpster Gang Demo",
+    "stores": [
+      "STEAM"
     ]
   },
   "dune awakening": {
@@ -12538,6 +12550,12 @@
       "STEAM"
     ]
   },
+  "freelances blood for profit": {
+    "name": "FreeLances: Blood for Profit",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "friday the 13th the game": {
     "name": "Friday the 13th: The Game",
     "stores": [
@@ -14574,6 +14592,12 @@
   },
   "hela demo": {
     "name": "Hela Demo",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "hela of mice magic": {
+    "name": "Hela: of Mice & Magic",
     "stores": [
       "STEAM"
     ]
@@ -19642,6 +19666,12 @@
     "name": "Might & Magic® X Legacy",
     "stores": [
       "UPLAY"
+    ]
+  },
+  "militsioner demo": {
+    "name": "Militsioner Demo",
+    "stores": [
+      "STEAM"
     ]
   },
   "milkmaid of the milky way": {
@@ -36796,6 +36826,12 @@
   },
   "virus x demo": {
     "name": "Virus X Demo",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "visage": {
+    "name": "Visage",
     "stores": [
       "STEAM"
     ]
