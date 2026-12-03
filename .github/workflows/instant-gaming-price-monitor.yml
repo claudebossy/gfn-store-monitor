@@ -33,6 +33,9 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
+      - name: Install browser for public ITAD deals
+        run: python -m playwright install --with-deps chromium
+
       - name: Track Instant Gaming prices
         run: |
           python instant_gaming_monitor.py
@@ -40,6 +43,13 @@ jobs:
       - name: Build GFN x Xbox Game Pass Ultimate catalog
         run: |
           python gfn_xbox_game_pass_catalog.py
+
+      - name: Build GeForce NOW daily deals
+        env:
+          GFN_COUNTRY: CH
+          GFN_LANGUAGE: en_US
+        run: |
+          python gfn_daily_deals.py
 
       - name: Commit updated price history
         run: |
@@ -50,6 +60,9 @@ jobs:
           git add site/data/gfn-xbox-game-pass-ultimate-catalog.json
           git add site/data/howlongtobeat-cache.json
           git add site/data/opencritic-cache.json
+          if [ -f site/data/gfn-daily-deals.json ]; then
+            git add site/data/gfn-daily-deals.json
+          fi
 
           if git diff --cached --quiet; then
             echo "No Pages data changes to commit."
