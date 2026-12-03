@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GeForce NOW daily deals</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --text: #25324a;
+        --muted: #61708a;
+        --border: rgba(192, 181, 214, 0.52);
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Inter, system-ui, sans-serif;
+        color: var(--text);
+        background: linear-gradient(135deg, #fff8fb, #eff6ff);
+      }
+      main { max-width: 1400px; margin: auto; padding: 24px; }
+      .hero, .panel, .game-card {
+        padding: 24px;
+        background: rgba(255, 255, 255, 0.85);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        box-shadow: 0 18px 40px rgba(155, 171, 203, 0.16);
+      }
+      .hero, .panel { margin-bottom: 20px; }
+      h1, h2, p { margin: 0 0 12px; }
+      p, small { color: var(--muted); }
+      a { color: #4f60c7; }
+      nav, .toolbar, .tags { display: flex; flex-wrap: wrap; gap: 12px; }
+      nav a, input, select {
+        padding: 10px 14px;
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        background: white;
+        color: var(--text);
+        font: inherit;
+      }
+      nav a { text-decoration: none; }
+      .meta { margin-top: 16px; }
+      .toolbar label { display: grid; gap: 8px; flex: 1; min-width: 180px; }
+      #games { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 20px; }
+      .game-card { padding: 0; overflow: hidden; }
+      .game-card img { width: 100%; aspect-ratio: 460 / 215; object-fit: cover; display: block; }
+      .game-content { padding: 20px; }
+      .score { font-weight: 700; color: #3d8068; }
+      .tag { padding: 5px 10px; background: #eef0ff; border-radius: 999px; font-size: 0.85rem; }
+      .offer { border-top: 1px solid var(--border); padding-top: 12px; margin-top: 12px; }
+      .price { font-size: 1.25rem; font-weight: 700; }
+      del { color: var(--muted); margin: 0 8px; font-size: 0.9rem; }
+      .discount { color: #3d8068; font-weight: 700; }
+      .offer p { margin-top: 8px; }
+      .offer a { display: inline-block; margin-top: 8px; font-weight: 600; }
+      #status { margin-bottom: 16px; }
+      #warning { color: #925615; }
+      [hidden] { display: none !important; }
+      @media (max-width: 600px) {
+        main { padding: 14px; }
+        .hero, .panel { padding: 18px; }
+        #games { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <h1>GeForce NOW daily deals</h1>
+        <p>Deals added or updated in the last 24 hours, at least 50% off,
+          and playable on GeForce NOW with the offered activation storefront.</p>
+        <p>The cheapest qualifying offer per game and supported activation storefront.</p>
+        <p>Ranked by OpenCritic Top Critic Average, highest first. Games without
+          a verified score appear last. Prices and availability are snapshots, not live quotes.</p>
+        <p>Some GeForce NOW games require a Premium membership and installation.
+          Confirm cloud access and regional restrictions before buying.</p>
+        <nav aria-label="Other pages">
+          <a href="./index.html">Instant Gaming tracker</a>
+          <a href="./game-pass-catalog.html">Game Pass catalog</a>
+          <a href="./monitor-history.html">Monitor history</a>
+        </nav>
+        <p class="meta" id="generated-at">Loading deals snapshot...</p>
+        <p id="warning" role="status" hidden></p>
+        <small>Deal data from <a href="https://isthereanydeal.com/">IsThereAnyDeal</a>.
+          Not affiliated with IsThereAnyDeal, NVIDIA, or OpenCritic.</small>
+      </section>
+      <section class="panel" aria-label="Deal filters">
+        <div class="toolbar">
+          <label>Search games <input id="search" type="search" placeholder="Game title" /></label>
+          <label>Activation storefront <select id="store"><option value="">All supported stores</option></select></label>
+          <label>Reviews <select id="reviews">
+            <option value="">All games</option>
+            <option value="scored">With OpenCritic score</option>
+            <option value="80">OpenCritic 80 or above</option>
+          </select></label>
+        </div>
+      </section>
+      <p id="status" role="status" aria-live="polite">Loading daily deals...</p>
+      <section id="games" aria-label="Games ranked by OpenCritic"></section>
+      <noscript>This overview requires JavaScript to load the deals snapshot.</noscript>
+    </main>
+    <script>
+      const state = { games: [], generatedAt: null };
+      const byId = (id) => document.getElementById(id);
+      const normalize = (value) => value.normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+
+      function score(game) {
+        const value = game.opencritic?.top_critic_score;
+        return typeof value === "number" && Number.isFinite(value) && value >= 0 && value <= 100
+          ? value : null;
+      }
+
+      function rankGames(games) {
+        return [...games].sort((a, b) => {
+          const left = score(a);
+          const right = score(b);
+          if (left === null && right !== null) return 1;
+          if (right === null && left !== null) return -1;
+          return (right ?? 0) - (left ?? 0) || a.title.localeCompare(b.title);
+        });
+      }
+
+      function currentOffers(game, now = Date.now()) {
+        const cutoff = now - 24 * 60 * 60 * 1000;
+        return game.offers.filter((offer) => {
+          const added = Date.parse(offer.timestamp);
+          const expires = offer.expiry ? Date.parse(offer.expiry) : Infinity;
+          return added >= cutoff && added <= now && expires > now
+            && offer.cut >= 50 && offer.price.amount >= 0
+            && offer.regular.amount > 0 && offer.price.amount * 2 <= offer.regular.amount
+            && offer.price.currency === offer.regular.currency
+            && offer.gfn_stores.length > 0;
+        });
+      }
+
+      function visibleGames(now = Date.now()) {
+        const words = normalize(byId("search").value).split(" ").filter(Boolean);
+        const store = byId("store").value;
+        const reviews = byId("reviews").value;
+        return rankGames(state.games).flatMap((game) => {
+          if (!words.every((word) => normalize(game.title).includes(word))) return [];
+          const value = score(game);
+          if (reviews === "scored" && value === null) return [];
+          if (reviews === "80" && (value === null || value < 80)) return [];
+          const offers = currentOffers(game, now)
+            .filter((offer) => !store || offer.gfn_stores.includes(store));
+          return offers.length ? [{ ...game, offers }] : [];
+        });
+      }
+
+      function element(tag, text, className) {
+        const node = document.createElement(tag);
+        if (text !== undefined) node.textContent = text;
+        if (className) node.className = className;
+        return node;
+      }
+
+      function safeLink(url) {
+        try {
+          const parsed = new URL(url);
+          return parsed.protocol === "https:" || parsed.protocol === "http:" ? url : null;
+        } catch {
+          return null;
+        }
+      }
+
+      function link(text, url) {
+        const node = element("a", text);
+        const safe = safeLink(url);
+        if (safe) {
+          node.href = safe;
+          node.target = "_blank";
+          node.rel = "noopener noreferrer";
+        }
+        return node;
+      }
+
+      function money(price) {
+        return new Intl.NumberFormat(undefined, {
+          style: "currency", currency: price.currency
+        }).format(price.amount);
+      }
+
+      function gameCard(game, index) {
+        const card = element("article", undefined, "game-card");
+        if (game.image_url && safeLink(game.image_url)) {
+          const image = element("img");
+          image.src = game.image_url;
+          image.alt = "";
+          image.loading = "lazy";
+          card.append(image);
+        }
+        const content = element("div", undefined, "game-content");
+        const heading = element("h2");
+        heading.append(link(`${index + 1}. ${game.title}`, game.itad_url));
+        content.append(heading);
+        const value = score(game);
+        const review = element("p", undefined, "score");
+        review.append(value === null ? element("span", "OpenCritic: not rated")
+          : link(`OpenCritic ${value}/100`, game.opencritic.url));
+        content.append(review);
+        for (const offer of game.offers) {
+          const row = element("div", undefined, "offer");
+          const price = element("div");
+          price.append(element("span", money(offer.price), "price"),
+            element("del", money(offer.regular)),
+            element("span", `-${offer.cut}%`, "discount"));
+          row.append(price);
+          const tags = element("div", undefined, "tags");
+          for (const store of offer.gfn_stores) {
+            tags.append(element("span", `${store} on GFN`, "tag"));
+          }
+          row.append(tags);
+          row.append(element("p", `Activation: ${offer.drm.map((drm) => drm.name).join(", ")}`));
+          if (offer.voucher) row.append(element("p", `Voucher required: ${offer.voucher}`));
+          const updated = new Date(offer.timestamp).toLocaleString();
+          row.append(element("p", `Added / updated: ${updated}`));
+          if (offer.expiry) {
+            row.append(element("p", `Expires: ${new Date(offer.expiry).toLocaleString()}`));
+          }
+          row.append(link(`View deal at ${offer.shop.name}`, offer.url));
+          content.append(row);
+        }
+        card.append(content);
+        return card;
+      }
+
+      function render() {
+        const games = visibleGames();
+        byId("games").replaceChildren(...games.map(gameCard));
+        byId("status").textContent = games.length
+          ? `${games.length} games, ranked by OpenCritic. Only matching, unexpired offers are shown.`
+          : "No matching deals in the last 24 hours. Try clearing filters or wait for the next update.";
+        const stale = state.generatedAt && Date.now() - Date.parse(state.generatedAt) > 7 * 60 * 60 * 1000;
+        byId("warning").hidden = !stale;
+        byId("warning").textContent = stale
+          ? "This snapshot is older than the six-hour refresh schedule. Prices or GFN support may have changed." : "";
+      }
+
+      async function load() {
+        try {
+          const response = await fetch("./data/gfn-daily-deals.json", { cache: "no-store" });
+          if (response.status === 404) {
+            throw new Error("Daily deals have not been generated yet. Run Update GitHub Pages Data to collect the public IsThereAnyDeal pages; no API key is needed.");
+          }
+          if (!response.ok) throw new Error(`Could not load deals (HTTP ${response.status}).`);
+          const data = await response.json();
+          if (!Array.isArray(data.games) || !Number.isFinite(Date.parse(data.generated_at))) {
+            throw new Error("The daily deals snapshot is invalid.");
+          }
+          state.games = data.games;
+          state.generatedAt = data.generated_at;
+          byId("generated-at").textContent = `Region: ${data.country} | Last updated: ${new Date(data.generated_at).toLocaleString()} | Refreshes every six hours`;
+          const stores = [...new Set(data.games.flatMap((game) =>
+            game.offers.flatMap((offer) => offer.gfn_stores)))].sort();
+          for (const store of stores) {
+            const option = element("option", store);
+            option.value = store;
+            byId("store").append(option);
+          }
+          render();
+        } catch (error) {
+          byId("generated-at").textContent = "Daily deals unavailable.";
+          byId("games").replaceChildren();
+          byId("status").textContent = error.message;
+        }
+      }
+
+      for (const id of ["search", "store", "reviews"]) {
+        byId(id).addEventListener(id === "search" ? "input" : "change", render);
+      }
+      load();
+      setInterval(() => { if (state.generatedAt) render(); }, 60000);
+    </script>
+  </body>
+</html>

@@ -253,6 +253,81 @@ and restores its full history.
 UI regression checks use Node.js 18 or newer and its built-in test
 runner: `node --test`.
 
+## GeForce NOW daily deals
+
+`site/daily-deals.html` lists IsThereAnyDeal deals added or updated in the
+**last 24 hours**, with **at least 50% off**, ranked by **OpenCritic Top
+Critic Average** (highest first). Unrated games appear last. Each offer
+must activate on a storefront supported for that specific game on
+GeForce NOW; a Steam key does not qualify for a game supported only on
+Epic. Search, activation-storefront, and review filters are available.
+The NVIDIA catalog includes both Ready-to-Play and Install-to-Play games;
+some require a Premium membership and installation. Confirm cloud access
+for your membership before buying.
+
+The generator browses IsThereAnyDeal's public website with headless
+Chromium, **without an API key or sign-in**. It selects Switzerland
+(`CH`) and EUR display prices, uses the site's 24-hour / 50% filters,
+includes mature games, and clicks **Load more Deals** until each
+activation storefront's results are complete. It shows the **cheapest
+qualifying offer per game and supported activation storefront** across
+retailers, not every retailer's offer. Browsing activation systems
+separately prevents an unsupported cheapest offer from hiding a
+qualifying offer at another retailer. GOG's direct store is checked
+separately because its offers may be labeled DRM-free.
+Large result sets are split into non-overlapping price ranges (and,
+when needed, discount or retailer ranges) to avoid overloading the
+website with thousands of rendered cards in one browser page. Every
+range must finish before a snapshot is published.
+Offers retain ITAD prices, currencies, voucher requirements, and
+original deal links.
+
+Title matching is conservative: punctuation, case, and trademark symbols
+are ignored, but editions, remasters, sequels, DLC, and bundles are not
+assumed to be interchangeable. Unknown activation systems are excluded.
+DRM-free offers qualify for GOG only when sold by GOG itself. OpenCritic
+uses the existing shared cache, but reviews for non-exact title matches
+are not used on this page.
+
+Direct storefront offers sometimes omit a redundant DRM label; for
+example, a purchase directly from Steam is a Steam license. This
+inference is limited to known direct storefronts, never third-party
+resellers with missing activation information.
+
+### Setup
+
+Run **Actions -> Update GitHub Pages Data -> Run workflow** to generate
+a snapshot and deploy the page. The workflow installs the browser
+automatically; no ITAD secret is required.
+
+The existing Pages data workflow refreshes the deals every six hours.
+Public-page or enrichment failures fail the update instead of publishing
+an empty success-shaped result. Browser collection is slower and more
+sensitive to website changes than the official API. Human-verification
+challenges are not bypassed; a blocked or incomplete page fails the run
+and leaves the previously published snapshot untouched. Browser
+credentials and session state are never extracted or persisted.
+
+For a local refresh, install the Python dependencies and Chromium, then run:
+
+    python -m pip install -r requirements.txt
+    python -m playwright install chromium
+    python gfn_daily_deals.py
+
+On Windows, use `py -3` instead of `python` if needed.
+
+The generated file is `site/data/gfn-daily-deals.json`. `GFN_COUNTRY`
+defaults to `CH` and controls both deal availability and GFN support;
+prices use the site's EUR display prices, without local conversion.
+The page shows the snapshot time and warns when updates are overdue.
+It hides offers that have expired or aged out of the rolling 24-hour
+window, including while a tab stays open. Always confirm current price,
+key activation, and regional restrictions at the retailer before buying.
+
+Focused generator regression checks use the standard library:
+
+    python -m unittest discover -s tests -p "test_daily_deals.py"
+
 The repository also builds a second static catalog page showing the
 overlap between the GeForce NOW catalog and Xbox Game Pass Ultimate, along
 with cached HowLongToBeat main-story durations and OpenCritic scores
