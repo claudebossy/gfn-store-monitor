@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:20:04+00:00",
+  "generated_at": "2026-12-03T07:11:40+00:00",
   "country": "CH",
   "language": "en_US",
   "entries": [
@@ -7922,6 +7922,40 @@
         },
         {
           "name": "Visage",
+          "stores": [
+            "STEAM"
+          ]
+        }
+      ],
+      "new_stores": []
+    },
+    {
+      "timestamp": "2026-12-03T07:11:40+00:00",
+      "baseline": false,
+      "catalog_game_count": 6393,
+      "new_game_count": 4,
+      "new_store_count": 0,
+      "new_games": [
+        {
+          "name": "American High School Basketball Dynasty",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Blind Descent",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Night Machine",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Walk Hero",
           "stores": [
             "STEAM"
           ]

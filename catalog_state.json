@@ -1380,6 +1380,12 @@
       "STEAM"
     ]
   },
+  "american high school basketball dynasty": {
+    "name": "American High School Basketball Dynasty",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "american truck simulator": {
     "name": "American Truck Simulator",
     "stores": [
@@ -3957,6 +3963,12 @@
   },
   "blind": {
     "name": "Blind",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "blind descent": {
+    "name": "Blind Descent",
     "stores": [
       "STEAM"
     ]
@@ -21236,6 +21248,12 @@
       "STEAM"
     ]
   },
+  "night machine": {
+    "name": "Night Machine",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "night of full moon": {
     "name": "Night of Full Moon",
     "stores": [
@@ -37087,6 +37105,12 @@
   },
   "wake explorer": {
     "name": "Wake Explorer",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "walk hero": {
+    "name": "Walk Hero",
     "stores": [
       "STEAM"
     ]
