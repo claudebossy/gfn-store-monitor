@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:11:40+00:00",
+  "generated_at": "2026-12-04T07:53:35+00:00",
   "country": "CH",
   "language": "en_US",
   "entries": [
@@ -7962,6 +7962,86 @@
         }
       ],
       "new_stores": []
+    },
+    {
+      "timestamp": "2026-12-04T07:53:35+00:00",
+      "baseline": false,
+      "catalog_game_count": 6401,
+      "new_game_count": 8,
+      "new_store_count": 2,
+      "new_games": [
+        {
+          "name": "Autobahn Police Simulator 4",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Cranked",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Dumpster Gang",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "HUNGER",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "One Million Coins",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Rayman Legends Retold",
+          "stores": [
+            "UPLAY"
+          ]
+        },
+        {
+          "name": "Rayman Origins Enhanced Edition",
+          "stores": [
+            "UPLAY"
+          ]
+        },
+        {
+          "name": "SOMBRAS: negative frames",
+          "stores": [
+            "STEAM"
+          ]
+        }
+      ],
+      "new_stores": [
+        {
+          "name": "Hela: of Mice & Magic",
+          "stores": [
+            "STEAM",
+            "XBOX"
+          ],
+          "new_stores": [
+            "XBOX"
+          ]
+        },
+        {
+          "name": "The Outlast Trials",
+          "stores": [
+            "EPIC",
+            "STEAM",
+            "XBOX"
+          ],
+          "new_stores": [
+            "XBOX"
+          ]
+        }
+      ]
     }
   ]
 }

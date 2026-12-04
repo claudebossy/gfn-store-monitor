@@ -2687,6 +2687,12 @@
       "STEAM"
     ]
   },
+  "autobahn police simulator 4": {
+    "name": "Autobahn Police Simulator 4",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "automachef": {
     "name": "Automachef",
     "stores": [
@@ -6859,6 +6865,12 @@
       "STEAM"
     ]
   },
+  "cranked": {
+    "name": "Cranked",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "crash bandicoot 4 it s about time": {
     "name": "Crash Bandicoot™ 4: It's About Time",
     "stores": [
@@ -9645,6 +9657,12 @@
     "name": "Duet Night Abyss",
     "stores": [
       "UNKNOWN"
+    ]
+  },
+  "dumpster gang": {
+    "name": "Dumpster Gang",
+    "stores": [
+      "STEAM"
     ]
   },
   "dumpster gang demo": {
@@ -14611,7 +14629,8 @@
   "hela of mice magic": {
     "name": "Hela: of Mice & Magic",
     "stores": [
-      "STEAM"
+      "STEAM",
+      "XBOX"
     ]
   },
   "helheim": {
@@ -15570,6 +15589,12 @@
     "name": "Hundred Days",
     "stores": [
       "EPIC",
+      "STEAM"
+    ]
+  },
+  "hunger": {
+    "name": "HUNGER",
+    "stores": [
       "STEAM"
     ]
   },
@@ -21956,6 +21981,12 @@
       "XBOX"
     ]
   },
+  "one million coins": {
+    "name": "One Million Coins",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "one more donut": {
     "name": "One More Donut",
     "stores": [
@@ -24992,8 +25023,20 @@
       "UPLAY"
     ]
   },
+  "rayman legends retold": {
+    "name": "Rayman Legends Retold",
+    "stores": [
+      "UPLAY"
+    ]
+  },
   "rayman origins": {
     "name": "Rayman® Origins",
+    "stores": [
+      "UPLAY"
+    ]
+  },
+  "rayman origins enhanced edition": {
+    "name": "Rayman Origins Enhanced Edition",
     "stores": [
       "UPLAY"
     ]
@@ -28772,6 +28815,12 @@
   },
   "sombie demo": {
     "name": "Sombie Demo",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "sombras negative frames": {
+    "name": "SOMBRAS: negative frames",
     "stores": [
       "STEAM"
     ]
@@ -33573,7 +33622,8 @@
     "name": "The Outlast Trials",
     "stores": [
       "EPIC",
-      "STEAM"
+      "STEAM",
+      "XBOX"
     ]
   },
   "the oversight bureau demo": {
