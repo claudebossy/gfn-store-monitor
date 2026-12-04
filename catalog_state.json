@@ -1813,6 +1813,12 @@
       "STEAM"
     ]
   },
+  "apple crumble": {
+    "name": "Apple Crumble",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "approximately up": {
     "name": "Approximately Up",
     "stores": [
@@ -8807,6 +8813,12 @@
       "STEAM"
     ]
   },
+  "dirt town": {
+    "name": "Dirt Town",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "dirty bomb": {
     "name": "Dirty Bomb®",
     "stores": [
@@ -11223,6 +11235,12 @@
   },
   "expeditions viking": {
     "name": "Expeditions: Viking",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "experiment 15": {
+    "name": "Experiment 15",
     "stores": [
       "STEAM"
     ]
@@ -22150,6 +22168,12 @@
       "STEAM"
     ]
   },
+  "orbital overdrive": {
+    "name": "Orbital Overdrive",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "orbital racer": {
     "name": "Orbital Racer",
     "stores": [
@@ -25026,6 +25050,7 @@
   "rayman legends retold": {
     "name": "Rayman Legends Retold",
     "stores": [
+      "STEAM",
       "UPLAY"
     ]
   },
@@ -25038,6 +25063,7 @@
   "rayman origins enhanced edition": {
     "name": "Rayman Origins Enhanced Edition",
     "stores": [
+      "STEAM",
       "UPLAY"
     ]
   },
@@ -26345,6 +26371,12 @@
   },
   "rosalie": {
     "name": "Rosalie",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "rosalie demo": {
+    "name": "Rosalie Demo",
     "stores": [
       "STEAM"
     ]
@@ -27896,6 +27928,12 @@
   },
   "shulero dice roguelike demo": {
     "name": "SHULERO – Dice Roguelike Demo",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "shunt haul rail logistics": {
+    "name": "Shunt & Haul: Rail Logistics",
     "stores": [
       "STEAM"
     ]
@@ -34367,6 +34405,12 @@
   },
   "thief simulator 2": {
     "name": "Thief Simulator 2",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "thief the dark project remastered": {
+    "name": "Thief: The Dark Project Remastered",
     "stores": [
       "STEAM"
     ]
