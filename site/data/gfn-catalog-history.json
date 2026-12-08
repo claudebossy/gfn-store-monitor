@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:57:14+00:00",
+  "generated_at": "2026-12-08T18:18:45+00:00",
   "country": "CH",
   "language": "en_US",
   "entries": [
@@ -8209,6 +8209,39 @@
           ],
           "new_stores": [
             "STEAM"
+          ]
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-08T18:18:45+00:00",
+      "baseline": false,
+      "catalog_game_count": 6415,
+      "new_game_count": 2,
+      "new_store_count": 1,
+      "new_games": [
+        {
+          "name": "A Game About Digging A Hole™ Together",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Wrath and Retribution",
+          "stores": [
+            "STEAM"
+          ]
+        }
+      ],
+      "new_stores": [
+        {
+          "name": "The Precinct",
+          "stores": [
+            "STEAM",
+            "XBOX"
+          ],
+          "new_stores": [
+            "XBOX"
           ]
         }
       ]

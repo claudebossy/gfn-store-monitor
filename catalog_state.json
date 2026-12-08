@@ -333,6 +333,12 @@
       "STEAM"
     ]
   },
+  "a game about digging a hole together": {
+    "name": "A Game About Digging A Hole™ Together",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "a game about penguins": {
     "name": "A Game About Penguins",
     "stores": [
@@ -33759,7 +33765,8 @@
   "the precinct": {
     "name": "The Precinct",
     "stores": [
-      "STEAM"
+      "STEAM",
+      "XBOX"
     ]
   },
   "the princess heart": {
@@ -38616,6 +38623,12 @@
   },
   "wrath aeon of ruin": {
     "name": "WRATH: Aeon of Ruin",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "wrath and retribution": {
+    "name": "Wrath and Retribution",
     "stores": [
       "STEAM"
     ]
