@@ -8341,6 +8341,12 @@
       "STEAM"
     ]
   },
+  "demockracy": {
+    "name": "Demockracy",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "demolish build vr": {
     "name": "Demolish & Build VR",
     "stores": [
@@ -28179,6 +28185,12 @@
       "STEAM"
     ]
   },
+  "sinking eternity demo": {
+    "name": "Sinking Eternity Demo",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "sinner sacrifice for redemption": {
     "name": "SINNER: Sacrifice for Redemption",
     "stores": [
@@ -32134,7 +32146,7 @@
   "terratech legion": {
     "name": "TerraTech Legion",
     "stores": [
-      "XBOX"
+      "STEAM"
     ]
   },
   "terratech legion demo": {
@@ -36932,6 +36944,12 @@
   },
   "virtua fighter 5 r e v o world stage": {
     "name": "Virtua Fighter 5 R.E.V.O. World Stage",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "virtual o": {
+    "name": "Virtual-O",
     "stores": [
       "STEAM"
     ]
