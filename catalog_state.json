@@ -4419,6 +4419,12 @@
       "STEAM"
     ]
   },
+  "bot vinnik chess masters academy": {
+    "name": "BOT.VINNIK Chess Masters Academy",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "boti byteland overclocked": {
     "name": "Boti: Byteland Overclocked",
     "stores": [
@@ -14125,6 +14131,12 @@
   },
   "guns gore cannoli": {
     "name": "Guns, Gore & Cannoli",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "guns of eschaton": {
+    "name": "Guns of Eschaton",
     "stores": [
       "STEAM"
     ]
@@ -27229,6 +27241,12 @@
       "STEAM"
     ]
   },
+  "seaworks trap season demo": {
+    "name": "Seaworks: Trap Season Demo",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "second chances": {
     "name": "Second Chances",
     "stores": [
@@ -29308,6 +29326,12 @@
   },
   "spaceslog": {
     "name": "SpaceSlog",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "spartacus blood arena": {
+    "name": "Spartacus Blood Arena",
     "stores": [
       "STEAM"
     ]
