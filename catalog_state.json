@@ -13,6 +13,12 @@
       "STEAM"
     ]
   },
+  "10 million cubes": {
+    "name": "10 Million Cubes",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "10 minute tower": {
     "name": "10 Minute Tower",
     "stores": [
@@ -3149,6 +3155,12 @@
       "STEAM"
     ]
   },
+  "barnburners": {
+    "name": "Barnburners",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "barony": {
     "name": "Barony",
     "stores": [
@@ -3734,6 +3746,24 @@
   },
   "bionic bay": {
     "name": "Bionic Bay",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "bioshock 2 legacy edition": {
+    "name": "BioShock™: 2: Legacy Edition",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "bioshock infinite legacy edition": {
+    "name": "BioShock™ Infinite: Legacy Edition",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "bioshock legacy edition": {
+    "name": "BioShock™: Legacy Edition",
     "stores": [
       "STEAM"
     ]
@@ -12965,6 +12995,12 @@
       "STEAM"
     ]
   },
+  "gamezero": {
+    "name": "GameZero",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "gang beasts": {
     "name": "Gang Beasts",
     "stores": [
@@ -20003,6 +20039,12 @@
       "STEAM"
     ]
   },
+  "moko island the last rally demo": {
+    "name": "Moko Island: The Last Rally Demo",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "moldrise": {
     "name": "MOLDRISE",
     "stores": [
@@ -22512,6 +22554,12 @@
   },
   "outcast second contact": {
     "name": "Outcast - Second Contact",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "outcity": {
+    "name": "Outcity",
     "stores": [
       "STEAM"
     ]
@@ -32212,7 +32260,7 @@
   "terratech legion": {
     "name": "TerraTech Legion",
     "stores": [
-      "STEAM"
+      "XBOX"
     ]
   },
   "terratech legion demo": {
@@ -34734,6 +34782,12 @@
     "stores": [
       "STEAM",
       "XBOX"
+    ]
+  },
+  "tinker islands": {
+    "name": "Tinker Islands",
+    "stores": [
+      "STEAM"
     ]
   },
   "tinker islands demo": {

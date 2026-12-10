@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:58:02+00:00",
+  "generated_at": "2026-12-10T22:36:06+00:00",
   "country": "CH",
   "language": "en_US",
   "entries": [
@@ -8350,6 +8350,80 @@
         }
       ],
       "new_stores": []
+    },
+    {
+      "timestamp": "2026-12-10T22:36:06+00:00",
+      "baseline": false,
+      "catalog_game_count": 6436,
+      "new_game_count": 9,
+      "new_store_count": 1,
+      "new_games": [
+        {
+          "name": "10 Million Cubes",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Barnburners",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "BioShock™: 2: Legacy Edition",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "BioShock™ Infinite: Legacy Edition",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "BioShock™: Legacy Edition",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "GameZero",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Moko Island: The Last Rally Demo",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Outcity",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Tinker Islands",
+          "stores": [
+            "STEAM"
+          ]
+        }
+      ],
+      "new_stores": [
+        {
+          "name": "TerraTech Legion",
+          "stores": [
+            "XBOX"
+          ],
+          "new_stores": [
+            "XBOX"
+          ]
+        }
+      ]
     }
   ]
 }
