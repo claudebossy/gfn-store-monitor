@@ -1055,6 +1055,12 @@
       "STEAM"
     ]
   },
+  "airport baggage simulator": {
+    "name": "Airport Baggage Simulator",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "airport ceo": {
     "name": "Airport CEO",
     "stores": [
@@ -6922,6 +6928,12 @@
       "STEAM"
     ]
   },
+  "crash time undercover": {
+    "name": "Crash Time - Undercover",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "crashlands": {
     "name": "Crashlands",
     "stores": [
@@ -9985,8 +9997,8 @@
       "STEAM"
     ]
   },
-  "dying light the beast restored land": {
-    "name": "Dying Light: The Beast Restored Land",
+  "dying light the beast": {
+    "name": "Dying Light: The Beast",
     "stores": [
       "EPIC",
       "STEAM"
@@ -10174,6 +10186,12 @@
   },
   "ecstatica ii": {
     "name": "Ecstatica II",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "edenfall legacy of the first wardens": {
+    "name": "Edenfall: Legacy of the First Wardens",
     "stores": [
       "STEAM"
     ]
@@ -15795,6 +15813,12 @@
   },
   "hyperparasite": {
     "name": "HyperParasite",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "hyperyuki snowboard syndicate demo": {
+    "name": "HYPERyuki: Snowboard Syndicate Demo",
     "stores": [
       "STEAM"
     ]
@@ -26018,6 +26042,12 @@
       "STEAM"
     ]
   },
+  "rise of the merchants": {
+    "name": "Rise of the Merchants",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "rise of the tomb raider": {
     "name": "Rise of the Tomb Raider™",
     "stores": [
@@ -27862,6 +27892,12 @@
   },
   "shogun showdown": {
     "name": "Shogun Showdown",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "shop simulator supermarket": {
+    "name": "Shop Simulator: Supermarket",
     "stores": [
       "STEAM"
     ]
@@ -34384,6 +34420,12 @@
       "STEAM"
     ]
   },
+  "theatre of war rearmed": {
+    "name": "Theatre of War: Rearmed",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "thehunter call of the wild": {
     "name": "theHunter: Call of the Wild™",
     "stores": [
@@ -35356,12 +35398,6 @@
   },
   "tower networking inc": {
     "name": "Tower Networking Inc.",
-    "stores": [
-      "STEAM"
-    ]
-  },
-  "tower of fantasy": {
-    "name": "Tower of Fantasy",
     "stores": [
       "STEAM"
     ]
@@ -36782,6 +36818,12 @@
   },
   "vanguard s descent demo": {
     "name": "Vanguard's Descent Demo",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "varthos heir to the throne": {
+    "name": "Varthos - Heir to the Throne",
     "stores": [
       "STEAM"
     ]
@@ -38517,6 +38559,12 @@
   },
   "world of warships legends": {
     "name": "World of Warships: Legends",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "world racing 2 champion edition": {
+    "name": "World Racing 2 - Champion Edition",
     "stores": [
       "STEAM"
     ]
