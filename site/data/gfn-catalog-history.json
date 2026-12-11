@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:36:06+00:00",
+  "generated_at": "2026-12-11T15:00:22+00:00",
   "country": "CH",
   "language": "en_US",
   "entries": [
@@ -8421,6 +8421,71 @@
           ],
           "new_stores": [
             "XBOX"
+          ]
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-11T15:00:22+00:00",
+      "baseline": false,
+      "catalog_game_count": 6440,
+      "new_game_count": 4,
+      "new_store_count": 3,
+      "new_games": [
+        {
+          "name": "Battleship Command",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "CONTROL Resonant Demo",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "EXODUS™ Demo",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Nova Swarm",
+          "stores": [
+            "STEAM"
+          ]
+        }
+      ],
+      "new_stores": [
+        {
+          "name": "BioShock™: 2: Legacy Edition",
+          "stores": [
+            "EPIC",
+            "STEAM"
+          ],
+          "new_stores": [
+            "EPIC"
+          ]
+        },
+        {
+          "name": "BioShock™ Infinite: Legacy Edition",
+          "stores": [
+            "EPIC",
+            "STEAM"
+          ],
+          "new_stores": [
+            "EPIC"
+          ]
+        },
+        {
+          "name": "BioShock™: Legacy Edition",
+          "stores": [
+            "EPIC",
+            "STEAM"
+          ],
+          "new_stores": [
+            "EPIC"
           ]
         }
       ]

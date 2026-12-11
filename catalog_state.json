@@ -3356,6 +3356,12 @@
       "STEAM"
     ]
   },
+  "battleship command": {
+    "name": "Battleship Command",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "battleships at dawn": {
     "name": "Battleships at Dawn!",
     "stores": [
@@ -3753,18 +3759,21 @@
   "bioshock 2 legacy edition": {
     "name": "BioShock™: 2: Legacy Edition",
     "stores": [
+      "EPIC",
       "STEAM"
     ]
   },
   "bioshock infinite legacy edition": {
     "name": "BioShock™ Infinite: Legacy Edition",
     "stores": [
+      "EPIC",
       "STEAM"
     ]
   },
   "bioshock legacy edition": {
     "name": "BioShock™: Legacy Edition",
     "stores": [
+      "EPIC",
       "STEAM"
     ]
   },
@@ -6685,6 +6694,12 @@
     "name": "CONTROL Resonant",
     "stores": [
       "EPIC",
+      "STEAM"
+    ]
+  },
+  "control resonant demo": {
+    "name": "CONTROL Resonant Demo",
+    "stores": [
       "STEAM"
     ]
   },
@@ -11257,6 +11272,12 @@
   },
   "exo rally championship": {
     "name": "Exo Rally Championship",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "exodus demo": {
+    "name": "EXODUS™ Demo",
     "stores": [
       "STEAM"
     ]
@@ -21703,6 +21724,12 @@
   },
   "nova strike": {
     "name": "Nova Strike",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "nova swarm": {
+    "name": "Nova Swarm",
     "stores": [
       "STEAM"
     ]
