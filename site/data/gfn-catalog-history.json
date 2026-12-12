@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:00:22+00:00",
+  "generated_at": "2026-12-12T09:30:19+00:00",
   "country": "CH",
   "language": "en_US",
   "entries": [
@@ -8486,6 +8486,44 @@
           ],
           "new_stores": [
             "EPIC"
+          ]
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-12T09:30:19+00:00",
+      "baseline": false,
+      "catalog_game_count": 6443,
+      "new_game_count": 3,
+      "new_store_count": 1,
+      "new_games": [
+        {
+          "name": "Don't Be Afraid 2 Demo",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "IRONWAKE Demo",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "PYR",
+          "stores": [
+            "STEAM"
+          ]
+        }
+      ],
+      "new_stores": [
+        {
+          "name": "TerraTech Legion",
+          "stores": [
+            "STEAM"
+          ],
+          "new_stores": [
+            "STEAM"
           ]
         }
       ]

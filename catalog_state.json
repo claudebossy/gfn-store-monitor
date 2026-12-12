@@ -9205,6 +9205,12 @@
       "STEAM"
     ]
   },
+  "don t be afraid 2 demo": {
+    "name": "Don't Be Afraid 2 Demo",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "don t die collect loot": {
     "name": "Don't Die, Collect Loot",
     "stores": [
@@ -11277,7 +11283,7 @@
     ]
   },
   "exodus demo": {
-    "name": "EXODUS™ Demo",
+    "name": "EXODUS Demo",
     "stores": [
       "STEAM"
     ]
@@ -16438,6 +16444,12 @@
   },
   "ironsmith medieval simulator": {
     "name": "Ironsmith Medieval Simulator",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "ironwake demo": {
+    "name": "IRONWAKE Demo",
     "stores": [
       "STEAM"
     ]
@@ -24685,6 +24697,12 @@
       "STEAM"
     ]
   },
+  "pyr": {
+    "name": "PYR",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "pyr demo": {
     "name": "PYR Demo",
     "stores": [
@@ -32287,7 +32305,7 @@
   "terratech legion": {
     "name": "TerraTech Legion",
     "stores": [
-      "XBOX"
+      "STEAM"
     ]
   },
   "terratech legion demo": {
