@@ -3756,6 +3756,12 @@
       "STEAM"
     ]
   },
+  "bioshock": {
+    "name": "BioShock™",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "bioshock 2 legacy edition": {
     "name": "BioShock™: 2: Legacy Edition",
     "stores": [
@@ -10845,6 +10851,12 @@
       "STEAM"
     ]
   },
+  "escape from playtime": {
+    "name": "Escape from Playtime",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "escape protocol online demo": {
     "name": "ESCAPE Protocol: Online (Demo)",
     "stores": [
@@ -12073,6 +12085,12 @@
       "STEAM"
     ]
   },
+  "fire and water spirits of the forest": {
+    "name": "Fire and Water: Spirits of the Forest",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "fire commander": {
     "name": "Fire Commander",
     "stores": [
@@ -12741,6 +12759,12 @@
   },
   "frog detective 3 corruption at cowboy county": {
     "name": "Frog Detective 3: Corruption at Cowboy County",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "froggy tidy up": {
+    "name": "Froggy Tidy Up",
     "stores": [
       "STEAM"
     ]
@@ -13610,6 +13634,12 @@
       "STEAM"
     ]
   },
+  "golf 5 max": {
+    "name": "Golf 5 MAX",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "golf club nostalgia": {
     "name": "Golf Club Nostalgia",
     "stores": [
@@ -13724,6 +13754,12 @@
   },
   "gorn 2": {
     "name": "GORN 2",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "gospodar s tales": {
+    "name": "Gospodar's Tales",
     "stores": [
       "STEAM"
     ]
@@ -15412,6 +15448,12 @@
       "STEAM"
     ]
   },
+  "homicidy": {
+    "name": "Homicidy",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "honey i joined a cult": {
     "name": "Honey, I Joined a Cult",
     "stores": [
@@ -17018,6 +17060,12 @@
   },
   "keywe": {
     "name": "KeyWe",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "kharkivvision 2035 demo": {
+    "name": "KharkivVision 2035 Demo",
     "stores": [
       "STEAM"
     ]
@@ -19532,6 +19580,12 @@
       "STEAM"
     ]
   },
+  "meltdown crew": {
+    "name": "Meltdown Crew",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "melty blood actress again current code": {
     "name": "Melty Blood Actress Again Current Code",
     "stores": [
@@ -20450,6 +20504,12 @@
   },
   "moss the forgotten relic": {
     "name": "Moss: The Forgotten Relic",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "mossback": {
+    "name": "Mossback",
     "stores": [
       "STEAM"
     ]
@@ -23977,6 +24037,12 @@
       "STEAM"
     ]
   },
+  "poppy playtime": {
+    "name": "Poppy Playtime",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "porcunipine": {
     "name": "Porcunipine",
     "stores": [
@@ -26451,6 +26517,12 @@
     "name": "Roguebook",
     "stores": [
       "EPIC",
+      "STEAM"
+    ]
+  },
+  "roll for order sort every set": {
+    "name": "Roll for Order: Sort Every Set!",
+    "stores": [
       "STEAM"
     ]
   },
@@ -32305,7 +32377,7 @@
   "terratech legion": {
     "name": "TerraTech Legion",
     "stores": [
-      "STEAM"
+      "XBOX"
     ]
   },
   "terratech legion demo": {
@@ -39460,6 +39532,12 @@
   },
   "zic zombies in city": {
     "name": "ZIC – Zombies in City",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "zifir cards of the depths": {
+    "name": "Zifir: Cards of the Depths",
     "stores": [
       "STEAM"
     ]

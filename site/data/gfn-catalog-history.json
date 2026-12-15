@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:58:46+00:00",
+  "generated_at": "2026-12-15T13:53:30+00:00",
   "country": "CH",
   "language": "en_US",
   "entries": [
@@ -8554,6 +8554,104 @@
       "new_store_count": 0,
       "new_games": [],
       "new_stores": []
+    },
+    {
+      "timestamp": "2026-12-15T13:53:30+00:00",
+      "baseline": false,
+      "catalog_game_count": 6456,
+      "new_game_count": 13,
+      "new_store_count": 1,
+      "new_games": [
+        {
+          "name": "BioShock™",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Escape from Playtime",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Fire and Water: Spirits of the Forest",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Froggy Tidy Up",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Golf 5 MAX",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Gospodar's Tales",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Homicidy",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "KharkivVision 2035 Demo",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Meltdown Crew",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Mossback",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Poppy Playtime",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Roll for Order: Sort Every Set!",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Zifir: Cards of the Depths",
+          "stores": [
+            "STEAM"
+          ]
+        }
+      ],
+      "new_stores": [
+        {
+          "name": "TerraTech Legion",
+          "stores": [
+            "XBOX"
+          ],
+          "new_stores": [
+            "XBOX"
+          ]
+        }
+      ]
     }
   ]
 }
