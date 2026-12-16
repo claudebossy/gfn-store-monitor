@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:30:42+00:00",
+  "generated_at": "2026-12-16T21:01:06+00:00",
   "country": "CH",
   "language": "en_US",
   "entries": [
@@ -8720,6 +8720,28 @@
           ]
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-16T21:01:06+00:00",
+      "baseline": false,
+      "catalog_game_count": 6466,
+      "new_game_count": 2,
+      "new_store_count": 0,
+      "new_games": [
+        {
+          "name": "BioShock® 2",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Neverwake",
+          "stores": [
+            "STEAM"
+          ]
+        }
+      ],
+      "new_stores": []
     }
   ]
 }

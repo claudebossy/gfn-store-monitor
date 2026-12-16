@@ -3762,6 +3762,12 @@
       "STEAM"
     ]
   },
+  "bioshock 2": {
+    "name": "BioShock® 2",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "bioshock 2 legacy edition": {
     "name": "BioShock™: 2: Legacy Edition",
     "stores": [
@@ -21361,6 +21367,12 @@
   },
   "neverinth": {
     "name": "Neverinth",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "neverwake": {
+    "name": "Neverwake",
     "stores": [
       "STEAM"
     ]
