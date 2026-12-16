@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:53:30+00:00",
+  "generated_at": "2026-12-16T08:30:42+00:00",
   "country": "CH",
   "language": "en_US",
   "entries": [
@@ -8649,6 +8649,74 @@
           ],
           "new_stores": [
             "XBOX"
+          ]
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-16T08:30:42+00:00",
+      "baseline": false,
+      "catalog_game_count": 6464,
+      "new_game_count": 8,
+      "new_store_count": 1,
+      "new_games": [
+        {
+          "name": "CrossPieces Arena",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Dead 4 Now: Bio-Weapon Simulator",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Forbidden Solitaire",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Me vs. You",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Sacre Bleu",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Sandcastle",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Shift At Midnight",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Wolfbane Demo",
+          "stores": [
+            "STEAM"
+          ]
+        }
+      ],
+      "new_stores": [
+        {
+          "name": "TerraTech Legion",
+          "stores": [
+            "STEAM"
+          ],
+          "new_stores": [
+            "STEAM"
           ]
         }
       ]

@@ -7195,6 +7195,12 @@
       "STEAM"
     ]
   },
+  "crosspieces arena": {
+    "name": "CrossPieces Arena",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "crow country": {
     "name": "Crow Country",
     "stores": [
@@ -7903,6 +7909,12 @@
   },
   "de exit eternal matters": {
     "name": "DE-EXIT - Eternal Matters",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "dead 4 now bio weapon simulator": {
+    "name": "Dead 4 Now: Bio-Weapon Simulator",
     "stores": [
       "STEAM"
     ]
@@ -12436,6 +12448,12 @@
   },
   "forager": {
     "name": "Forager",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "forbidden solitaire": {
+    "name": "Forbidden Solitaire",
     "stores": [
       "STEAM"
     ]
@@ -19372,6 +19390,12 @@
   },
   "mazebound hunt gather run": {
     "name": "MAZEBOUND: Hunt, Gather, Run!",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "me vs you": {
+    "name": "Me vs. You",
     "stores": [
       "STEAM"
     ]
@@ -26872,6 +26896,12 @@
       "STEAM"
     ]
   },
+  "sacre bleu": {
+    "name": "Sacre Bleu",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "sacred 2 gold": {
     "name": "Sacred 2 Gold",
     "stores": [
@@ -27024,6 +27054,12 @@
   },
   "sand raiders of sophie": {
     "name": "SAND: Raiders of Sophie",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "sandcastle": {
+    "name": "Sandcastle",
     "stores": [
       "STEAM"
     ]
@@ -27979,6 +28015,12 @@
   },
   "shields of loyalty": {
     "name": "Shields of Loyalty",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "shift at midnight": {
+    "name": "Shift At Midnight",
     "stores": [
       "STEAM"
     ]
@@ -32377,7 +32419,7 @@
   "terratech legion": {
     "name": "TerraTech Legion",
     "stores": [
-      "XBOX"
+      "STEAM"
     ]
   },
   "terratech legion demo": {
@@ -38503,6 +38545,12 @@
   },
   "wolf s gang": {
     "name": "Wolf's Gang",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "wolfbane demo": {
+    "name": "Wolfbane Demo",
     "stores": [
       "STEAM"
     ]
