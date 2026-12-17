@@ -28507,6 +28507,12 @@
       "STEAM"
     ]
   },
+  "sir we have an orc problem": {
+    "name": "Sir, We Have an Orc Problem",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "sir whoopass immortal death": {
     "name": "Sir Whoopass™: Immortal Death",
     "stores": [
@@ -31875,6 +31881,12 @@
   },
   "synthetik 2": {
     "name": "SYNTHETIK 2",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "system arrival": {
+    "name": "System Arrival",
     "stores": [
       "STEAM"
     ]
