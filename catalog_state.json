@@ -2717,6 +2717,12 @@
       "STEAM"
     ]
   },
+  "auto supply simulator": {
+    "name": "Auto Supply Simulator",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "autobahn police simulator 4": {
     "name": "Autobahn Police Simulator 4",
     "stores": [
@@ -5060,6 +5066,12 @@
   },
   "call to arms gates of hell ostfront": {
     "name": "Call to Arms - Gates of Hell: Ostfront",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "calm bricks demo": {
+    "name": "Calm Bricks Demo",
     "stores": [
       "STEAM"
     ]
