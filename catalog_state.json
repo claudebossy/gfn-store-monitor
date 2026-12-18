@@ -19357,6 +19357,12 @@
       "STEAM"
     ]
   },
+  "master of command": {
+    "name": "Master of Command",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "master of magic": {
     "name": "Master of Magic",
     "stores": [
@@ -32491,7 +32497,7 @@
   "terratech legion": {
     "name": "TerraTech Legion",
     "stores": [
-      "STEAM"
+      "XBOX"
     ]
   },
   "terratech legion demo": {
