@@ -5228,6 +5228,12 @@
       "XBOX"
     ]
   },
+  "car rental simulator prologue early days": {
+    "name": "Car Rental Simulator: Prologue - Early Days",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "car trader simulator": {
     "name": "Car Trader Simulator",
     "stores": [
@@ -11552,6 +11558,12 @@
       "STEAM"
     ]
   },
+  "fakutori": {
+    "name": "Fakutori",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "fakutori demo": {
     "name": "Fakutori Demo",
     "stores": [
@@ -12815,6 +12827,12 @@
     "name": "From Space",
     "stores": [
       "XBOX"
+    ]
+  },
+  "from the depths": {
+    "name": "From the Depths",
+    "stores": [
+      "STEAM"
     ]
   },
   "front page sports football": {
@@ -21773,6 +21791,12 @@
       "STEAM"
     ]
   },
+  "north pole workshop": {
+    "name": "North Pole Workshop",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "northgard definitive edition": {
     "name": "Northgard: Definitive Edition",
     "stores": [
@@ -22250,6 +22274,12 @@
   },
   "one million coins": {
     "name": "One Million Coins",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "one more asteroid": {
+    "name": "One More Asteroid",
     "stores": [
       "STEAM"
     ]
