@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:14:58+00:00",
+  "generated_at": "2026-12-20T04:55:59+00:00",
   "country": "CH",
   "language": "en_US",
   "entries": [
@@ -8943,6 +8943,15 @@
     },
     {
       "timestamp": "2026-12-19T21:14:58+00:00",
+      "baseline": false,
+      "catalog_game_count": 6481,
+      "new_game_count": 0,
+      "new_store_count": 0,
+      "new_games": [],
+      "new_stores": []
+    },
+    {
+      "timestamp": "2026-12-20T04:55:59+00:00",
       "baseline": false,
       "catalog_game_count": 6481,
       "new_game_count": 0,
