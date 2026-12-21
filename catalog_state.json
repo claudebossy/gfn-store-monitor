@@ -1103,6 +1103,12 @@
       "STEAM"
     ]
   },
+  "aislebound": {
+    "name": "Aislebound",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "ajax s trial": {
     "name": "Ajax’s Trial",
     "stores": [
@@ -5357,6 +5363,12 @@
   },
   "carnival hunt": {
     "name": "Carnival Hunt",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "carpet daddy": {
+    "name": "Carpet Daddy",
     "stores": [
       "STEAM"
     ]
@@ -28899,6 +28911,12 @@
       "STEAM"
     ]
   },
+  "sloppy forgeries": {
+    "name": "Sloppy Forgeries",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "slot or not": {
     "name": "Slot or Not",
     "stores": [
@@ -37504,6 +37522,12 @@
   },
   "voltage high society": {
     "name": "Voltage High Society",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "voltage high society demo": {
+    "name": "Voltage High Society Demo",
     "stores": [
       "STEAM"
     ]
