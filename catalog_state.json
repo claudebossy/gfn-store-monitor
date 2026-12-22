@@ -16328,6 +16328,12 @@
       "STEAM"
     ]
   },
+  "infinite rails": {
+    "name": "Infinite Rails",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "infinity strash dragon quest the adventure of dai": {
     "name": "Infinity Strash: DRAGON QUEST The Adventure of Dai",
     "stores": [
@@ -22006,6 +22012,12 @@
   },
   "obliteracers": {
     "name": "Obliteracers",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "oboro no ichi": {
+    "name": "Oboro no Ichi",
     "stores": [
       "STEAM"
     ]
@@ -28913,6 +28925,12 @@
   },
   "sloppy forgeries": {
     "name": "Sloppy Forgeries",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "sloppy forgeries friend pass": {
+    "name": "Sloppy Forgeries Friend Pass",
     "stores": [
       "STEAM"
     ]
