@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:44:13+00:00",
+  "generated_at": "2026-12-23T22:53:48+00:00",
   "country": "CH",
   "language": "en_US",
   "entries": [
@@ -9105,6 +9105,45 @@
       "new_store_count": 0,
       "new_games": [],
       "new_stores": []
+    },
+    {
+      "timestamp": "2026-12-23T22:53:48+00:00",
+      "baseline": false,
+      "catalog_game_count": 6493,
+      "new_game_count": 3,
+      "new_store_count": 1,
+      "new_games": [
+        {
+          "name": "Fine the Needle",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Hood Warfare 2",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Underkeep",
+          "stores": [
+            "STEAM"
+          ]
+        }
+      ],
+      "new_stores": [
+        {
+          "name": "Graveyard Keeper",
+          "stores": [
+            "EPIC",
+            "STEAM"
+          ],
+          "new_stores": [
+            "EPIC"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -12133,6 +12133,12 @@
       "STEAM"
     ]
   },
+  "fine the needle": {
+    "name": "Fine the Needle",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "finnish cottage simulator": {
     "name": "Finnish Cottage Simulator",
     "stores": [
@@ -13954,6 +13960,7 @@
   "graveyard keeper": {
     "name": "Graveyard Keeper",
     "stores": [
+      "EPIC",
       "STEAM"
     ]
   },
@@ -15542,6 +15549,12 @@
     "name": "Honkai: Star Rail",
     "stores": [
       "UNKNOWN"
+    ]
+  },
+  "hood warfare 2": {
+    "name": "Hood Warfare 2",
+    "stores": [
+      "STEAM"
     ]
   },
   "hop step sing astral piece": {
@@ -36813,6 +36826,12 @@
   },
   "underground garage": {
     "name": "Underground Garage",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "underkeep": {
+    "name": "Underkeep",
     "stores": [
       "STEAM"
     ]
