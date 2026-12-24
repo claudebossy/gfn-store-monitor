@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:43:29+00:00",
+  "generated_at": "2026-12-24T22:47:45+00:00",
   "show": "hacks",
   "sitemap_url": "https://www.hbomax.com/ch/en/sitemap/shows",
   "entries": [
@@ -2063,6 +2063,12 @@
     },
     {
       "timestamp": "2026-12-24T13:43:29+00:00",
+      "available": false,
+      "match_count": 0,
+      "matches": []
+    },
+    {
+      "timestamp": "2026-12-24T22:47:45+00:00",
       "available": false,
       "match_count": 0,
       "matches": []
