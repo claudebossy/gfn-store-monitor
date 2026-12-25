@@ -3006,6 +3006,12 @@
       "XBOX"
     ]
   },
+  "badbee": {
+    "name": "BadBee",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "badlands crew": {
     "name": "Badlands Crew",
     "stores": [
@@ -9334,6 +9340,12 @@
   },
   "doomed lands": {
     "name": "Doomed Lands",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "doomgard": {
+    "name": "Doomgard",
     "stores": [
       "STEAM"
     ]
@@ -20919,6 +20931,18 @@
   },
   "mutiny island": {
     "name": "Mutiny Island",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "mutiny island 2 the pirate s court": {
+    "name": "Mutiny Island 2: The Pirate's Court",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "mutiny island 2 the pirate s court demo": {
+    "name": "Mutiny Island 2: The Pirate's Court Demo",
     "stores": [
       "STEAM"
     ]
@@ -34279,6 +34303,12 @@
       "STEAM"
     ]
   },
+  "the roast coffee shop simulator": {
+    "name": "The Roast - Coffee Shop Simulator",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "the rogue prince of persia": {
     "name": "The Rogue Prince of Persia",
     "stores": [
@@ -34680,6 +34710,12 @@
   },
   "the walking dead the telltale definitive series": {
     "name": "The Walking Dead: The Telltale Definitive Series",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "the whispering bones demo": {
+    "name": "The Whispering Bones Demo",
     "stores": [
       "STEAM"
     ]
@@ -37124,6 +37160,12 @@
       "STEAM"
     ]
   },
+  "vampire party": {
+    "name": "Vampire Party",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "vampire survivors": {
     "name": "Vampire Survivors",
     "stores": [
@@ -38439,6 +38481,12 @@
   },
   "whisper of a rose": {
     "name": "Whisper of a Rose",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "whisper of the swallows": {
+    "name": "Whisper of the Swallows",
     "stores": [
       "STEAM"
     ]

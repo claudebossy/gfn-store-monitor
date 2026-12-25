@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:41:58+00:00",
+  "generated_at": "2026-12-25T22:51:01+00:00",
   "country": "CH",
   "language": "en_US",
   "entries": [
@@ -9188,6 +9188,64 @@
       "new_game_count": 0,
       "new_store_count": 0,
       "new_games": [],
+      "new_stores": []
+    },
+    {
+      "timestamp": "2026-12-25T22:51:01+00:00",
+      "baseline": false,
+      "catalog_game_count": 6500,
+      "new_game_count": 8,
+      "new_store_count": 0,
+      "new_games": [
+        {
+          "name": "BadBee",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Doomgard",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Mutiny Island 2: The Pirate's Court",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Mutiny Island 2: The Pirate's Court Demo",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "The Roast - Coffee Shop Simulator",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "The Whispering Bones Demo",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Vampire Party",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Whisper of the Swallows",
+          "stores": [
+            "STEAM"
+          ]
+        }
+      ],
       "new_stores": []
     }
   ]
