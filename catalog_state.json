@@ -4145,6 +4145,12 @@
       "STEAM"
     ]
   },
+  "blood rails": {
+    "name": "Blood Rails",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "blood rails demo": {
     "name": "Blood Rails Demo",
     "stores": [
@@ -5949,6 +5955,12 @@
   },
   "cielchan anime desktop ai companion": {
     "name": "CielChan: Anime Desktop AI Companion",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "cinderia": {
+    "name": "Cinderia",
     "stores": [
       "STEAM"
     ]
@@ -17943,6 +17955,18 @@
       "STEAM"
     ]
   },
+  "lawgivers": {
+    "name": "Lawgivers",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "lawgivers ii": {
+    "name": "Lawgivers II",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "lawn mowing simulator": {
     "name": "Lawn Mowing Simulator",
     "stores": [
@@ -18837,6 +18861,12 @@
   },
   "lucy dreaming": {
     "name": "Lucy Dreaming",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "ludus magnatus gladiator manager simulator": {
+    "name": "Ludus Magnatus: Gladiator Manager Simulator",
     "stores": [
       "STEAM"
     ]
@@ -22606,6 +22636,12 @@
       "STEAM"
     ]
   },
+  "ore bastards demo": {
+    "name": "Ore Bastards Demo",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "orgynizer": {
     "name": "Orgynizer",
     "stores": [
@@ -22804,6 +22840,12 @@
   },
   "outbreak the nightmare chronicles": {
     "name": "Outbreak: The Nightmare Chronicles",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "outbreak vengeance": {
+    "name": "Outbreak Vengeance",
     "stores": [
       "STEAM"
     ]
@@ -33102,6 +33144,12 @@
       "STEAM"
     ]
   },
+  "the death game report": {
+    "name": "The Death Game Report",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "the detectorist guild demo": {
     "name": "The Detectorist Guild Demo",
     "stores": [
@@ -35033,6 +35081,12 @@
       "STEAM"
     ]
   },
+  "through the varnish": {
+    "name": "Through the Varnish",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "thunder wolves": {
     "name": "Thunder Wolves",
     "stores": [
@@ -36612,6 +36666,12 @@
   },
   "two strikes": {
     "name": "Two Strikes",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "two two agents demo": {
+    "name": "Two & Two: Agents Demo",
     "stores": [
       "STEAM"
     ]

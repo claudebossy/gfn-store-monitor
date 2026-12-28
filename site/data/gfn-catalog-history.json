@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:22:38+00:00",
+  "generated_at": "2026-12-28T22:24:29+00:00",
   "country": "CH",
   "language": "en_US",
   "entries": [
@@ -9309,6 +9309,76 @@
       "new_game_count": 0,
       "new_store_count": 0,
       "new_games": [],
+      "new_stores": []
+    },
+    {
+      "timestamp": "2026-12-28T22:24:29+00:00",
+      "baseline": false,
+      "catalog_game_count": 6510,
+      "new_game_count": 10,
+      "new_store_count": 0,
+      "new_games": [
+        {
+          "name": "Blood Rails",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Cinderia",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Lawgivers",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Lawgivers II",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Ludus Magnatus: Gladiator Manager Simulator",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Ore Bastards Demo",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Outbreak Vengeance",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "The Death Game Report",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Through the Varnish",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Two & Two: Agents Demo",
+          "stores": [
+            "STEAM"
+          ]
+        }
+      ],
       "new_stores": []
     }
   ]
