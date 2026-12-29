@@ -13742,6 +13742,12 @@
       "STEAM"
     ]
   },
+  "golf it": {
+    "name": "Golf It!",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "golf with your friends": {
     "name": "Golf With Your Friends",
     "stores": [
@@ -32643,7 +32649,7 @@
   "terratech legion": {
     "name": "TerraTech Legion",
     "stores": [
-      "XBOX"
+      "STEAM"
     ]
   },
   "terratech legion demo": {
@@ -36772,6 +36778,12 @@
   },
   "ultimate fishing simulator 3 demo": {
     "name": "Ultimate Fishing® Simulator 3 (Demo)",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "ultimate hunting": {
+    "name": "Ultimate Hunting®",
     "stores": [
       "STEAM"
     ]
