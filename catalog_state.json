@@ -6175,6 +6175,12 @@
       "STEAM"
     ]
   },
+  "citystate metropolis": {
+    "name": "Citystate Metropolis",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "civil purgatory": {
     "name": "Civil Purgatory",
     "stores": [
@@ -17243,6 +17249,12 @@
   },
   "killbug": {
     "name": "KILLBUG",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "killdozer simulator": {
+    "name": "KILLDOZER SIMULATOR",
     "stores": [
       "STEAM"
     ]
@@ -37363,6 +37375,12 @@
   },
   "vein": {
     "name": "VEIN",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "vekarra": {
+    "name": "VEKARRA",
     "stores": [
       "STEAM"
     ]
