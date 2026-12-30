@@ -1735,6 +1735,12 @@
       "STEAM"
     ]
   },
+  "another world 20th anniversary edition": {
+    "name": "Another World – 20th Anniversary Edition",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "antagonist": {
     "name": "Antagonist",
     "stores": [
@@ -2597,6 +2603,12 @@
   },
   "astro colony": {
     "name": "Astro Colony",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "astro duel 2": {
+    "name": "Astro Duel 2",
     "stores": [
       "STEAM"
     ]
@@ -7311,6 +7323,12 @@
       "STEAM"
     ]
   },
+  "crunky s critter collector": {
+    "name": "Crunky's Critter Collector",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "crunky s fun rager": {
     "name": "Crunky's Fun Rager",
     "stores": [
@@ -7861,6 +7879,12 @@
   },
   "darq complete edition": {
     "name": "DARQ: Complete Edition",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "darts player simulator": {
+    "name": "Darts Player Simulator",
     "stores": [
       "STEAM"
     ]
@@ -26143,6 +26167,12 @@
       "STEAM"
     ]
   },
+  "retro district game store simulator": {
+    "name": "Retro District - Game Store Simulator",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "retro football boss": {
     "name": "Retro Football Boss",
     "stores": [
@@ -36488,6 +36518,24 @@
   },
   "truckful": {
     "name": "Truckful",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "true fear forsaken souls part 1": {
+    "name": "True Fear: Forsaken Souls Part 1",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "true fear forsaken souls part 2": {
+    "name": "True Fear: Forsaken Souls Part 2",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "true fear forsaken souls part 3": {
+    "name": "True Fear: Forsaken Souls Part 3",
     "stores": [
       "STEAM"
     ]

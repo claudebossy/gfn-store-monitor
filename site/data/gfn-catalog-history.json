@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:17:50+00:00",
+  "generated_at": "2026-12-30T19:28:42+00:00",
   "country": "CH",
   "language": "en_US",
   "entries": [
@@ -9443,6 +9443,64 @@
         },
         {
           "name": "VEKARRA",
+          "stores": [
+            "STEAM"
+          ]
+        }
+      ],
+      "new_stores": []
+    },
+    {
+      "timestamp": "2026-12-30T19:28:42+00:00",
+      "baseline": false,
+      "catalog_game_count": 6523,
+      "new_game_count": 8,
+      "new_store_count": 0,
+      "new_games": [
+        {
+          "name": "Another World – 20th Anniversary Edition",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Astro Duel 2",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Crunky's Critter Collector",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Darts Player Simulator",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "Retro District - Game Store Simulator",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "True Fear: Forsaken Souls Part 1",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "True Fear: Forsaken Souls Part 2",
+          "stores": [
+            "STEAM"
+          ]
+        },
+        {
+          "name": "True Fear: Forsaken Souls Part 3",
           "stores": [
             "STEAM"
           ]
