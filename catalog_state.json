@@ -11898,6 +11898,12 @@
       "STEAM"
     ]
   },
+  "farmer s dynasty 2": {
+    "name": "Farmer's Dynasty 2",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "farmer s father save the innocence": {
     "name": "Farmer's Father: Save the Innocence",
     "stores": [
@@ -21326,6 +21332,12 @@
       "STEAM"
     ]
   },
+  "necrosis last dispatch demo": {
+    "name": "Necrosis: Last Dispatch Demo",
+    "stores": [
+      "STEAM"
+    ]
+  },
   "nedra": {
     "name": "NEDRA",
     "stores": [
@@ -23684,6 +23696,7 @@
   "permafrost": {
     "name": "Permafrost",
     "stores": [
+      "GOG",
       "STEAM"
     ]
   },
@@ -24226,6 +24239,12 @@
   },
   "poker club": {
     "name": "Poker Club",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "police chief simulator": {
+    "name": "Police Chief Simulator",
     "stores": [
       "STEAM"
     ]
@@ -27671,6 +27690,7 @@
   "sea of stars sunset edition": {
     "name": "Sea of Stars: Sunset Edition",
     "stores": [
+      "EPIC",
       "STEAM",
       "XBOX"
     ]
@@ -34610,6 +34630,7 @@
   "the survivalists": {
     "name": "The Survivalists",
     "stores": [
+      "EPIC",
       "STEAM"
     ]
   },
@@ -34806,6 +34827,12 @@
   },
   "the walking dead the telltale definitive series": {
     "name": "The Walking Dead: The Telltale Definitive Series",
+    "stores": [
+      "STEAM"
+    ]
+  },
+  "the water listens": {
+    "name": "The Water Listens",
     "stores": [
       "STEAM"
     ]
