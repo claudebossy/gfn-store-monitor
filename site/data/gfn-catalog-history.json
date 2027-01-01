@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:49:17+00:00",
+  "generated_at": "2027-01-01T19:49:01+00:00",
   "country": "CH",
   "language": "en_US",
   "entries": [
@@ -9607,6 +9607,25 @@
           ],
           "new_stores": [
             "XBOX"
+          ]
+        }
+      ]
+    },
+    {
+      "timestamp": "2027-01-01T19:49:01+00:00",
+      "baseline": false,
+      "catalog_game_count": 6527,
+      "new_game_count": 0,
+      "new_store_count": 1,
+      "new_games": [],
+      "new_stores": [
+        {
+          "name": "TerraTech Legion",
+          "stores": [
+            "STEAM"
+          ],
+          "new_stores": [
+            "STEAM"
           ]
         }
       ]
