@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:33:42+00:00",
+  "generated_at": "2027-01-01T06:49:17+00:00",
   "country": "CH",
   "language": "en_US",
   "entries": [
@@ -9588,6 +9588,25 @@
           ],
           "new_stores": [
             "EPIC"
+          ]
+        }
+      ]
+    },
+    {
+      "timestamp": "2027-01-01T06:49:17+00:00",
+      "baseline": false,
+      "catalog_game_count": 6527,
+      "new_game_count": 0,
+      "new_store_count": 1,
+      "new_games": [],
+      "new_stores": [
+        {
+          "name": "TerraTech Legion",
+          "stores": [
+            "XBOX"
+          ],
+          "new_stores": [
+            "XBOX"
           ]
         }
       ]
